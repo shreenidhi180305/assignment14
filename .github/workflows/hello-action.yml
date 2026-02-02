@@ -1,0 +1,16 @@
+name: My First Action
+
+on: [workflow_dispatch]  # Lets you trigger it manually
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest  # Free Linux machine GitHub provides
+    steps:
+      - name: Checkout code  # Downloads your repo
+        uses: actions/checkout@v4
+      
+      - name: 23f3003316@ds.study.iitm.ac.in  # Your required step with email
+        run: echo "Hello from my custom action!"
+      
+      - name: List files
+        run: ls -la  # Shows what's in your repo
